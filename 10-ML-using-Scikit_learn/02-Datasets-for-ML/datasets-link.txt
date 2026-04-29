@@ -1,0 +1,5 @@
+websites for datasets:
+1. openml.org
+2. UCI ML repositort
+3. kaggle.com/datasets
+4. tensorflow.org/datasets

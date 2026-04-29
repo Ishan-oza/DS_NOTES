@@ -1,0 +1,38 @@
+Homework / Practice:
+Q1. A card is drawn from a standard deck. What is the probability of drawing a red card or a queen?
+A1. - Total number of cards = 52
+	- Total Red cards       = 26
+	- Total Queens      	= 4
+
+	- we have to find the condition where we want either Red or Queen but not both
+	- so we will substract the condition from both the possibilites where we are getting Red and Queen at the same time.
+
+	- P(Red)   = 26/52
+			   = 1/2
+
+	- P(Queen) = 4/52
+			   = 1/13
+
+	- P(Red and Queen) = 2/52
+					   = 1/26
+
+
+	- P(Red or Queen) = P(Red) + P(Queen) - P(Red and Queen)
+					  = (1/2) + (1/13) - (1/26)
+					  = 7/13
+
+
+Q2. If two dice are rolled, what is the probability that both show even numbers?
+A2. - For dice 1, the probability of getting even = 3/6
+												  = 1/2
+
+	- For dice 2, the probability of getting even = 3/6
+												  = 1/2
+
+	- For both the dice = P(dice 1) * P(dice 2)    {Because both are independent events}
+						= (1/2) * (1/2)
+						= 1/4
+
+
+Q3. Think of an example from your daily life where two events are dependent.
+A3. If I forget my umbrella, the probability I get wet increases.

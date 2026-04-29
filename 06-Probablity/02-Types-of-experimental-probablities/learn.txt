@@ -1,0 +1,50 @@
+Types of Experiments:
+	- Deterministic Experiment
+	- Probabilistic Experiment
+
+Deterministic Experiment: - Always produces the same outcome when repeated under identical conditions.
+						  - In simple terms, we have the knowledge clearly what we are going to do
+                          - Example: If I put a cloth in a bucket full of water, then I am 100% sure that the cloth will be wet for sure.
+
+Probabilistic Example: - Outcome is uncertain and may vary even if the experiment is repeated under identical conditions.                          
+					   - Here we don't have the surety that what is going to happen.
+					   - Also called RANDOM Experiments.
+
+
+Sample Space:
+	- The sample space is the 'set of all possible outcomes of a probabilistic experiment'.
+	- Example: Tossing a coin ->   {H, T}
+			   Rolling a die ->    {1, 2, 3, 4, 5, 6}
+			   Tossing 2 coins ->  {HH, HT, TH, TT}
+
+General Formulas:
+	- For Coin (if you flip 'n' times) -> 2^n
+	- For Die (if you roll 'n' times)  -> 6^n
+
+let say: How many ways can a die be rolled thrice?
+so ANS:  6^n where n = 3, so 6*6*6 = 216
+
+
+Special case of CARDS: 
+	- Deck of cards = 52 cards
+					  |
+					  |___ 26 Red cards
+					  |    |
+					  |	   |___ 13 Hearts ♥
+					  |	   |
+					  |    |___ 13 Diamonds ♦
+					  |
+					  |
+					  |___ 26 Black cards
+					  	   |
+					  	   |___ 13 Spades ♠
+					  	   |
+					  	   |___ 13 Clubs ♣
+
+	- These all ar edivided into:  4 A
+								   4 K (face cards)
+								   4 Q (face cards)
+								   4 J (face cards)
+								   4 [2-10] (numbers)
+
+				   Total = 16+36 = 52 cards

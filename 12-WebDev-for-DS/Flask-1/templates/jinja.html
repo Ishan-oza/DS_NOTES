@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jinja2</title>
+</head>
+<body>
+    <b>Thanks for loggin in. We have recieved your info.</b>
+    <br>
+    <br>
+    Hii, My name is {{name}} and My primary language is {{language}}       <!-- here we have used the variable of main.py using jinnja2-->
+    {% for number in numbers %}
+        <p>{{number}}</p>
+    {% endfor %}
+
+    {{foot | safe}}    <!-- For the injuction, we must have to write | safe while using that variable here. This is a security feature. -->
+
+</body>
+</html>

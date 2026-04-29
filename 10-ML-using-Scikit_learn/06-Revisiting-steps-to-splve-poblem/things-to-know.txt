@@ -1,0 +1,16 @@
+Steps to model a problem as a ML Problem:
+  1. Look at the bigger picture: (Why making model?)
+  2. Get the data -> (we might want to write a program to automate this step)
+  3. Explore and Visulize the data
+  4. Prepare the data
+  5. Select a model and train it
+  6. Fine tune your model
+  7. Present and launch your model
+
+
+Ask question to yourself:
+	1. Is it Supervised or UnSupervised or Reinforcement?
+	2. Is it Classification or Regression?  {
+											  classification: where the o/p can be classefied. like dog or cat, man or woman
+											  Regression: where the o/p falls in a range. like -50 to 50, o/p can be 64.32
+											}

@@ -1,0 +1,130 @@
+In Git, there are 3 areas: - Untracked area
+                           - Staging area
+                           - Tracked area
+
+- In Untracked area (i.e. a folder), we have to initialize git (using 'git init'), so git can see all the files.
+- By using git add 'file_name' or use 'git add .' so git sends all the files in the Staging area.
+- Once the files are added in Staging area, we can starting commit using 'git commit -m "commit meaasge"' which makes a check point of our folder.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+1. git init                                             This initialize git in the current folder
+2. git add .                                            This add all the files in the staging area
+3. git commit -m "Initial commit"                       This makes commit in of the changes with a message
+4. git restore file_name                                This will take you the last state where where we were before, also restores file if it is deleted
+5. git restore .                                        This restores all the files.
+6. git log                                              This shows all the commits which we have made
+7. git clone repo_link                                  This clone the repo from GitGub to our system
+8. git log --oneline                                    This shows all the commits in single single line
+9. git diff                                             This shows what you've changed but haven't staged yet.
+10. git diff --staged                                   This shows changes in files that have been staged for commit but not yet committed.
+11. git diff HEAD~1 HEAD                                This compares the last commit with the current one.
+12. git restore --staged file_name                      This remove files from staging area but keep changes.
+
+13. git add file.txt                                    This rewrites the last commit — you can change the message, add more files, or even remove stuff — without creating a new commit.
+    git commit -m "Initial commit"
+    git commit --amend  
+    git commit -m "Fixed typo, added feature"  
+
+
+15. git reset --soft HEAD~1                             This resets to the previous commit stage, and the file goes to the staging area from commit area.
+16. git reset HEAD~1                                    This undoes the last commit (but keeps the changes in your working directory — not in the commit history).
+
+17. git reset --hard HEAD~1                             --hard permanently deletes uncommitted work!
+                                                        Undoes the last commit AND removes all changes from the working directory and staging area.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+18. git branch                                          This helps to see the available branches.
+19. git switch -c branch_name                           This makes a new branch and also switch to that branch.
+20. git switch branch_name                              This just switches to an existing branch.
+21. git merge branch_name                               This merges the other branch with the current branch.
+22. git branch -d branch_name                           This deletes the branch.
+23. git checkout --ours file_name                       If any merge-conflict happends, and we want to accept currect branch file.
+24. git checkout --theirs file_name                     If any merge-conflict happends, and we want to accept the other branch file.
+25. git branch -m new_name                              This renames the current branch name.
+26. git branch -m old_name new_name                     This changes the old name to new name of any branch.
+27. git branch --merged                                 This shows the list of merged branches.
+28. git branch --no-merged                              This shows the list of branches which are not merged.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+29. git remote add origin https://github.com/Ishan-oza/first-website.git
+Explanation: remote is a command used to remotely connect our folder.
+             add origin means add the folder to this link and name it origin.
+
+30. git branch -M main
+Explanation: This renames the master to main (coz github uses main as the master branch)
+
+31. git push -u origin main
+Explanation: This pushes the whole folder the origin (i.e. the link of github) and on the main branch and says that "In future also, push on this origin only".
+
+32. git pull 
+Explanation: This pulls all the changes made by others on this code, to our device.
+
+33. git remote -v  
+Explanation: This gives us all the remotes which we have for fetch and push.
+
+34. git pull origin branch_name
+Explanation: This pulls only specific branch from all the branches of origin.
+
+35. git stash
+Explanation: This stores the non staged files in stash for temporarily so that we can push our existing code on main branch.
+             It temporarily saves our uncommitted changes so we can work on something else, then come back and re-apply them later.
+
+36. git stash pop
+Explanation: This pops the last stash and make our code same as it was just before doing git stash.
+
+37. git stash save "saving message"
+Explanation: This saves the stash with message.
+
+38. git stash -u 
+Explanation: This stashes untracked files also.
+
+39. git stash list
+Explanation: This shows all the stashes.
+
+40. git stash apply
+Explanation: This applies the latest stash.
+
+41. git stash apply stash@{stash_number}
+Explanation: This applies the stash which we want to apply.
+
+42. gits stash drop
+Explanation: This removes the most recent stash.
+
+43. git stash drop stash@{stash_number}
+Explanation: This drops the specific stash.
+
+44. git stash clear
+Explanation: This removes all the stashes.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+If we have a file of 50GB let say I have 'model.det', so we will not push it to github. Instead we will make a .gitignore file, put the name of the big file in .gitignore
+add it to staging area and finally push the .gitignore to main branch. 
+This will not upload the 50GB file and git will not track that big file (which is in .gitignore)
+
+
+
+If there more files which are large in size but have same extensions, so we can directly add a line     *.dat    or    *.txt     or anything
+so it will ignore all the files with that extension.
+
+
+
+If we have to add a whole folder, we just have to write the name and / 
+this will add the whole folder.
+
+
+for other .gitignore patterns, see the handbook.
+
+we can even see the patterns for .gitignore from the gitignore repo available on internet
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+

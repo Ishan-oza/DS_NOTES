@@ -1,0 +1,54 @@
+Q1. You roll a fair six-sided die. What is the probability of getting an even number?
+A1. Sample Space = {1, 2, 3, 4, 5, 6}
+
+	Probability = F(o)/P(o)    i.e.  favourable_outcomes / possible_outcomes
+
+	even = [2, 4, 6]			favourable_outcomes = 3
+	total = [1, 2, 3, 4, 5, 6]  possible_outcomes = 6
+
+	Probability = 3/6  = 1/2
+
+
+Q2. Two coins are tossed. Find the sample space associated with this random experiment.
+A2. Total number of cases in sample space (for a coin) = 2^n
+	Here n = 2
+
+	Number of elements in Sample Space = 2^2 = 4
+
+	Sample Space = {(H, H), (H, T), (T, H), (T, T)}
+
+
+Q3. Two six-sided dice are rolled. What is the probability that the sum is 7?
+A3. Number of cases in Sample Space = 6^n
+							    |S| = 6^2 = 36
+
+	Event that gives 7 as sum = (1, 6), (2, 5), (3, 4), (4, 3), (5, 2), (6, 1)
+	  							|E| = 6
+
+	Probability = f(o) / P(o)
+				= 6/36 
+				= 1/6
+
+
+Q4. A bag contains 3 red, 2 blue, and 5 green balls. What is the probability of randomly selecting a red ball?
+A4. Total numbers of ball in bag |S| = 3+2+5 = 10
+	P(red) = 3/10
+
+	P(blue) = 2/10 
+			= 1/5
+
+	P(green) = 5/10
+			 = 1/2
+
+
+Q5. A card is drawn at random from a deck. Find the probability of:
+	- Getting a heart
+	- Getting a face card
+A5. P(heart) = f(o)/p(o)
+			 = 13/52
+			 = 1/4
+
+	P(face cards) = f(o)/p(o)
+				  = (4*3)/52
+				  = 12/52
+				  = 3/13

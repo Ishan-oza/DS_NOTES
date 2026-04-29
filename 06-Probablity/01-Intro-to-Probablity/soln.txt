@@ -1,0 +1,11 @@
+Quick Quiz:
+Q1. What is the probability of rolling a 5 on a fair six-sided die?
+A1. 1/6
+
+Q2. Two fair six-sided dice are rolled. What is the probability that at least one of the dice shows a 4?
+A2. 11/36
+
+Q3. List three real-world problems in Data Science where probability is involved.
+A3. i) For guessing the missing values
+	ii) For predicting the weather data
+	iii) For guessing the election outcomes
